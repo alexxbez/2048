@@ -1,7 +1,7 @@
 package main
 
 import (
-	"2048/internal/model"
+	"github.com/alexxbez/2048/internal/model"
 )
 
 func main() {

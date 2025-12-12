@@ -1,7 +1,7 @@
 package model
 
 import (
-	"2048/internal/logic"
+	"github.com/alexxbez/2048/internal/logic"
 
 	tea "github.com/charmbracelet/bubbletea"
 )
